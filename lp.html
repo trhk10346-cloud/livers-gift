@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>TikTok LIVE、ちょっとやってみたい。｜SCENE 1 ライバーズ</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SCENE 1 ライバーズ">
+<meta property="og:title" content="TikTok LIVE、ちょっとやってみたい。｜SCENE 1 ライバーズ">
+<meta property="og:description" content="TikTok LIVEをはじめてみたい18歳以上の方へ。準備から一緒に考えます。公式LINEで気軽に相談できます。">
+<meta property="og:url" content="https://trhk10346-cloud.github.io/livers-gift/lp.html">
+<meta property="og:image" content="https://trhk10346-cloud.github.io/livers-gift/lp-ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>body { margin: 0; } img { max-width: 100%; } [hidden] { display: none !important; }</style>
+<meta name="description" content="TikTok LIVEをはじめてみたい18歳以上の方へ。準備から一緒に考えます。公式LINEで気軽に相談できます。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Yusei+Magic&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<style>
+/* concept: the moment before the first live. 3-2-1, comments rolling in, stickers and marker notes on a loud blue.
+   layout: poster-like hero (stacked headline + live-room phone), a ticker, then sticker cards. single look on purpose.
+   type: Dela Gothic One (display), Yusei Magic (marker notes), Zen Kaku Gothic New (text). */
+:root {
+  --ink: #14141F;
+  --blue: #2B54FF;
+  --blue-deep: #1B3BD6;
+  --sky: #DCE5FF;
+  --pink: #FF4F9A;
+  --pink-soft: #FFD6E8;
+  --lemon: #FFE94A;
+  --paper: #F6F7FF;
+  --white: #FFFFFF;
+  --line: #06C755;
+  --gray: #4A4D63;
+  --display: "Dela Gothic One", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  --body: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+  --hand: "Yusei Magic", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; overflow-x: clip; }
+body { background: var(--paper); color: var(--ink); font-family: var(--body); font-weight: 500; font-size: 16px; line-height: 1.8; overflow-x: clip; word-break: auto-phrase; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+p { text-wrap: pretty; }
+.nb { white-space: nowrap; }
+.wrap { max-width: 1080px; margin-inline: auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.disp { font-family: var(--display); font-weight: 400; line-height: 1.25; letter-spacing: .01em; text-wrap: balance; }
+.hand { font-family: var(--hand); font-weight: 400; }
+
+/* buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-family: var(--display); font-size: 18px; line-height: 1.3; color: var(--ink); background: var(--line); border: 3px solid var(--ink); border-radius: 999px; padding: 15px 28px; text-decoration: none; box-shadow: 5px 5px 0 var(--ink); transition: transform .12s ease, box-shadow .12s ease; cursor: pointer; }
+.btn:hover { transform: translate(2px, 2px); box-shadow: 3px 3px 0 var(--ink); }
+.btn:active { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); }
+.btn svg { flex: none; }
+.btn.pink { background: var(--pink); }
+.btn.big { font-size: 20px; padding: 18px 34px; }
+@media (max-width: 380px) { .btn.big { font-size: 17px; padding: 16px 22px; } }
+
+/* hero */
+.hero { position: relative; background: var(--blue); color: var(--white); overflow: hidden; margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: env(safe-area-inset-top, 0px); }
+.hero::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255, 255, 255, .24) 1.5px, transparent 1.7px); background-size: 20px 20px; -webkit-mask-image: linear-gradient(180deg, #000 0, transparent 90%); mask-image: linear-gradient(180deg, #000 0, transparent 90%); }
+.bar { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 14px; }
+.brand { font-family: var(--display); font-size: 15px; letter-spacing: .02em; display: flex; align-items: center; gap: 8px; }
+.brand::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--lemon); border: 2px solid var(--ink); }
+.bar a { font-family: var(--display); font-size: 12.5px; text-decoration: none; background: var(--white); color: var(--ink); border: 2.5px solid var(--ink); border-radius: 999px; padding: 4px 14px; line-height: 1.5; box-shadow: 3px 3px 0 var(--ink); }
+.hero-grid { position: relative; display: grid; gap: 34px; padding-block: 12px 84px; }
+.copy { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+.eyebrow { font-family: var(--hand); font-size: 16px; background: var(--lemon); color: var(--ink); border: 3px solid var(--ink); border-radius: 999px; padding: 3px 16px; transform: rotate(-2deg); }
+.h1 { font-family: var(--display); font-weight: 400; font-size: clamp(34px, 10.2vw, 68px); line-height: 1.2; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.h1 span { white-space: nowrap; }
+.h1 mark { display: inline-block; background: var(--pink); color: var(--ink); padding: 0 .16em; border: 3px solid var(--ink); border-radius: 14px; transform: rotate(-2.5deg); box-shadow: 5px 5px 0 var(--ink); }
+.lead { font-size: 16.5px; font-weight: 700; max-width: 29em; }
+.cta { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.cta small { font-family: var(--hand); font-size: 15px; color: var(--lemon); }
+.arrow { display: none; }
+
+/* the live room */
+.stage { position: relative; justify-self: center; width: min(100%, 300px); }
+.phone { position: relative; width: 100%; aspect-ratio: 9 / 17.2; background: var(--ink); border-radius: 42px; padding: 10px; box-shadow: 10px 10px 0 rgba(20, 20, 31, .4); transform: rotate(2deg); }
+.screen { position: relative; width: 100%; height: 100%; border-radius: 33px; overflow: hidden; background: var(--lemon); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.screen::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(20, 20, 31, .13) 1.4px, transparent 1.6px); background-size: 14px 14px; }
+.livepill { position: absolute; left: 14px; top: 14px; display: flex; align-items: center; gap: 6px; background: var(--pink); color: var(--white); font-family: var(--display); font-size: 12px; line-height: 1; border: 2.5px solid var(--ink); border-radius: 999px; padding: 6px 12px; z-index: 2; }
+.livepill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--white); animation: blink 1.2s steps(2, jump-none) infinite; }
+.greet { position: absolute; left: 0; right: 0; top: 24%; text-align: center; transform: rotate(-4deg); }
+.greet .disp { display: block; font-size: 31px; line-height: 1.3; color: var(--ink); }
+.greet svg { display: block; width: 70%; margin: 2px auto 0; }
+.cd { display: none; position: absolute; inset: 0; place-items: center; font-family: var(--display); font-size: 132px; color: var(--ink); -webkit-text-stroke: 0; text-shadow: 6px 6px 0 var(--white); }
+.screen.counting .cd { display: grid; }
+.screen.counting .greet, .screen.counting .feed { visibility: hidden; }
+.feed { position: absolute; left: 12px; right: 44px; bottom: 16px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.feed li { background: var(--white); color: var(--ink); border: 2.5px solid var(--ink); border-radius: 999px; padding: 3px 12px; font-size: 12.5px; font-weight: 700; line-height: 1.6; max-width: 100%; }
+.feed li.pop { animation: pop .35s ease-out both; }
+.hearts { position: absolute; right: 8px; bottom: 12px; width: 40px; height: 72%; pointer-events: none; }
+.heart { position: absolute; right: 4px; bottom: 0; width: 26px; height: 26px; animation: floatUp var(--d, 3s) ease-out forwards; }
+.heart svg { width: 100%; height: 100%; display: block; }
+.stage figcaption { margin-top: 14px; text-align: center; font-size: 12px; color: #DCE5FF; }
+.burst { position: absolute; right: -18px; top: -34px; width: 98px; height: 98px; transform: rotate(10deg); display: grid; place-items: center; text-align: center; z-index: 3; pointer-events: none; }
+.burst svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.burst span { position: relative; font-family: var(--display); font-size: 11.5px; line-height: 1.3; color: var(--ink); }
+.burst b { display: block; font-family: var(--display); font-weight: 400; font-size: 18px; line-height: 1.1; }
+.spark { position: absolute; width: 34px; height: 34px; }
+.spark.a { left: -8px; top: 22px; width: 30px; height: 30px; }
+.spark.b { left: 4px; top: 36%; width: 24px; height: 24px; }
+
+/* ticker */
+.strip { position: relative; z-index: 2; margin: -30px -24px 8px; width: calc(100% + 48px); transform: rotate(-1.6deg); overflow: hidden; background: var(--lemon); border-block: 3px solid var(--ink); }
+.strip-in { display: flex; width: max-content; animation: slide 26s linear infinite; }
+.seq { display: flex; align-items: center; flex: none; }
+.seq span { font-family: var(--display); font-size: 19px; line-height: 1; padding: 13px 0; white-space: nowrap; }
+.seq i { display: inline-block; width: 18px; height: 18px; margin-inline: 22px; background: var(--pink); border: 0; clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%); }
+
+/* sections */
+.s { padding-block: 64px; position: relative; }
+.kicker { font-family: var(--hand); font-size: 17px; color: var(--blue-deep); display: inline-block; transform: rotate(-2deg); }
+.h2 { font-family: var(--display); font-weight: 400; font-size: clamp(25px, 7vw, 40px); line-height: 1.3; letter-spacing: .02em; }
+.head { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; margin-bottom: 30px; }
+.st { background: var(--white); border: 3px solid var(--ink); border-radius: 20px; box-shadow: 6px 6px 0 var(--ink); }
+
+/* worries */
+.worries { background-image: radial-gradient(rgba(43, 84, 255, .16) 1.4px, transparent 1.6px); background-size: 22px 22px; }
+.bubbles { display: flex; flex-direction: column; gap: 14px; max-width: 640px; }
+.wgrid { display: grid; gap: 26px; grid-template-areas: "h" "b" "a"; }
+.wgrid .head { grid-area: h; margin-bottom: 0; }
+.wgrid .bubbles { grid-area: b; }
+.wgrid .after { grid-area: a; margin-top: 0; }
+.bubbles li { position: relative; align-self: flex-start; max-width: 92%; font-weight: 700; line-height: 1.6; padding: 12px 18px; border: 3px solid var(--ink); border-radius: 22px 22px 22px 4px; background: var(--white); box-shadow: 4px 4px 0 var(--ink); transform: rotate(-1.2deg); }
+.bubbles li:nth-child(2) { align-self: flex-end; background: var(--pink-soft); border-radius: 22px 22px 4px 22px; transform: rotate(1.4deg); }
+.bubbles li:nth-child(3) { background: var(--lemon); transform: rotate(-.6deg); }
+.bubbles li:nth-child(4) { align-self: flex-end; background: var(--sky); border-radius: 22px 22px 4px 22px; transform: rotate(1deg); }
+.bubbles li:nth-child(5) { transform: rotate(-1.6deg); }
+.after { margin-top: 30px; font-family: var(--display); font-size: clamp(19px, 5vw, 26px); line-height: 1.55; letter-spacing: .04em; text-wrap: balance; }
+.after em { font-style: normal; background: linear-gradient(transparent 62%, var(--lemon) 62%); padding-inline: .1em; }
+
+/* what we do */
+.can { background: var(--blue); color: var(--white); }
+.can .kicker { color: var(--lemon); }
+.cards { display: grid; grid-template-columns: 1fr; gap: 22px; }
+.card { color: var(--ink); padding: 22px 20px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.card:nth-child(1) { background: var(--white); transform: rotate(-1deg); }
+.card:nth-child(2) { background: var(--pink-soft); transform: rotate(.8deg); }
+.card:nth-child(3) { background: var(--lemon); transform: rotate(-.6deg); }
+.card .ic { width: 54px; height: 54px; border: 3px solid var(--ink); border-radius: 50%; background: var(--white); display: grid; place-items: center; margin-bottom: 2px; }
+.card h3 { font-family: var(--display); font-weight: 400; font-size: 21px; line-height: 1.4; letter-spacing: .03em; }
+.card p { font-size: 15px; font-weight: 500; line-height: 1.85; }
+.note-line { margin-top: 26px; font-size: 14.5px; color: #DCE5FF; }
+.about { margin-top: 18px; padding: 16px 18px; font-size: 15px; background: rgba(255, 255, 255, .12); border: 2px dashed rgba(255, 255, 255, .6); border-radius: 16px; max-width: 40em; }
+.about b { font-family: var(--display); font-weight: 400; color: var(--lemon); }
+
+/* free set + gacha */
+.gift { background: var(--paper); }
+.gacha { display: grid; gap: 18px; padding: 22px 20px; background: var(--white); max-width: 760px; }
+.machine { width: 150px; height: auto; margin-inline: auto; display: block; }
+.machine.shake { animation: shake .5s ease; transform-origin: 50% 90%; }
+.g-out { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.g-tag { font-weight: 900; font-size: 12.5px; line-height: 1; background: var(--lemon); border: 2.5px solid var(--ink); border-radius: 999px; padding: 6px 12px; }
+.g-text { font-weight: 700; font-size: 17px; line-height: 1.75; min-height: 4.4em; background: var(--sky); border: 3px solid var(--ink); border-radius: 18px 18px 18px 4px; padding: 14px 16px; width: 100%; }
+.g-text.pop { animation: pop .35s ease-out both; }
+.gacha .btn { width: 100%; }
+.tickets { margin-top: 30px; display: grid; grid-template-columns: 1fr; gap: 12px; }
+.tickets li { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px 13px; border: 3px solid var(--ink); border-radius: 16px; background: var(--white); box-shadow: 4px 4px 0 var(--ink); min-width: 0; }
+.tickets li:nth-child(1) { background: var(--pink-soft); }
+.tickets li:nth-child(2) { background: var(--lemon); }
+.tickets li:nth-child(3) { background: var(--sky); }
+.tickets li:nth-child(4) { background: var(--white); }
+.tickets li:nth-child(5) { background: var(--pink-soft); }
+.tickets b { font-weight: 900; font-size: 16.5px; line-height: 1.45; }
+.tickets span { font-size: 14px; line-height: 1.7; }
+.gift-note { margin-top: 18px; font-size: 14.5px; color: var(--gray); }
+
+/* flow */
+.flow { background: var(--white); border-block: 3px solid var(--ink); }
+.steps { counter-reset: step; display: flex; flex-direction: column; max-width: 640px; }
+.steps li { counter-increment: step; position: relative; padding: 0 0 26px 74px; min-height: 76px; }
+.steps li:last-child { padding-bottom: 0; min-height: 0; }
+.steps li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 54px; height: 54px; display: grid; place-items: center; font-family: var(--display); font-size: 25px; line-height: 1; background: var(--lemon); border: 3px solid var(--ink); border-radius: 50%; box-shadow: 3px 3px 0 var(--ink); }
+.steps li:nth-child(even)::before { background: var(--pink); }
+.steps li:not(:last-child)::after { content: ""; position: absolute; left: 25px; top: 62px; bottom: 6px; border-left: 3px dashed var(--ink); }
+.steps b { display: block; font-size: 17.5px; line-height: 1.6; padding-top: 10px; }
+.steps li > span { display: block; font-size: 14.5px; line-height: 1.75; color: var(--gray); font-weight: 500; }
+.tag { display: inline-block; font-family: var(--hand); font-size: 14px; line-height: 1.3; background: var(--lemon); border: 2px solid var(--ink); border-radius: 999px; padding: 1px 10px; margin-left: 6px; transform: rotate(-3deg); }
+.memo { margin-top: 28px; max-width: 640px; padding: 16px 18px; font-size: 15px; background: var(--pink-soft); border: 3px solid var(--ink); border-radius: 18px; box-shadow: 5px 5px 0 var(--ink); }
+.split { display: grid; gap: 8px; }
+
+/* faq */
+.faq { display: flex; flex-direction: column; gap: 14px; max-width: 760px; }
+.faq details { background: var(--white); border: 3px solid var(--ink); border-radius: 18px; box-shadow: 4px 4px 0 var(--ink); }
+.faq details[open] { background: #FFFBE0; }
+.faq summary { list-style: none; cursor: pointer; position: relative; display: flex; gap: 12px; align-items: flex-start; padding: 14px 48px 14px 14px; font-weight: 700; line-height: 1.65; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::before { content: "Q"; flex: none; width: 30px; height: 30px; display: grid; place-items: center; font-family: var(--display); font-size: 15px; line-height: 1; background: var(--pink); border: 2.5px solid var(--ink); border-radius: 50%; }
+.faq summary::after { content: "＋"; position: absolute; right: 16px; top: 14px; font-family: var(--display); font-size: 18px; }
+.faq details[open] summary::after { content: "－"; }
+.faq details p { padding: 0 18px 18px 56px; font-size: 15px; color: var(--gray); }
+.more { margin-top: 20px; font-size: 14.5px; }
+.more a { font-weight: 700; }
+
+/* closing */
+.end { background: var(--blue); color: var(--white); text-align: center; overflow: hidden; }
+.end::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255, 255, 255, .22) 1.5px, transparent 1.7px); background-size: 20px 20px; -webkit-mask-image: linear-gradient(0deg, #000 0, transparent 85%); mask-image: linear-gradient(0deg, #000 0, transparent 85%); }
+.end .wrap { position: relative; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.end .hand { font-size: 18px; color: var(--lemon); transform: rotate(-2deg); }
+.end .disp { font-size: clamp(30px, 9vw, 54px); }
+.end .caution { font-size: 12.5px; color: #DCE5FF; max-width: 28em; }
+
+footer { background: var(--ink); color: #D8DBEE; font-size: 12.5px; line-height: 1.9; }
+footer .wrap { padding-block: 28px; display: flex; flex-direction: column; gap: 6px; }
+footer b { font-family: var(--display); font-weight: 400; color: var(--white); font-size: 14px; }
+
+/* phone-only bar */
+.sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); display: flex; justify-content: center; transition: transform .25s ease; }
+.sticky .btn { width: 100%; max-width: 420px; padding-block: 14px; font-size: 17px; }
+.sticky.hide { transform: translateY(130%); }
+
+@keyframes blink { 50% { opacity: .15; } }
+@keyframes pop { from { transform: translateY(10px) scale(.96); } to { transform: none; } }
+@keyframes floatUp { from { transform: translate(0, 0) scale(.7); opacity: 1; } to { transform: translate(var(--x, 0), -200px) scale(1.2); opacity: 0; } }
+@keyframes slide { to { transform: translateX(-50%); } }
+@keyframes shake { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(-7deg); } 45% { transform: rotate(6deg); } 70% { transform: rotate(-4deg); } }
+
+@media (max-width: 759px) { footer .wrap { padding-bottom: 108px; } }
+@media (min-width: 760px) {
+  .sticky { display: none; }
+  .s { padding-block: 92px; }
+  .hero-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); align-items: center; gap: 48px; padding-block: 26px 104px; }
+  .arrow { display: block; position: absolute; left: 346px; top: -18px; width: 110px; }
+  .wgrid { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); grid-template-areas: "h b" "a b"; column-gap: 64px; align-items: start; }
+  .bubbles { max-width: none; }
+  .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; }
+  .tickets { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .gacha { grid-template-columns: 170px minmax(0, 1fr); align-items: center; gap: 26px; padding: 26px; }
+  .gacha .btn { grid-column: 2; justify-self: start; width: auto; }
+  .split { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 60px; align-items: start; }
+  .h2 { font-size: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .strip-in, .livepill::before, .feed li.pop, .g-text.pop, .machine.shake, .heart { animation: none; }
+  .btn, .sticky { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="bar">
+      <p class="brand">SCENE 1 ライバーズ</p>
+      <a href="https://lin.ee/980fgAi">公式LINE</a>
+    </div>
+    <div class="hero-grid">
+      <div class="copy">
+        <p class="eyebrow">18歳以上の人へ</p>
+        <h1 class="h1"><span>TikTok LIVE、</span><span><mark>ちょっと</mark></span><span>やってみたい。</span></h1>
+        <p class="lead">何話す？ どう映る？ 誰か来てくれる？<br>その「？」、準備から一緒に考えよう。</p>
+        <div class="cta" data-cta>
+          <a class="btn big" href="https://lin.ee/980fgAi"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#14141F" d="M12 3C6.5 3 2 6.6 2 11c0 2.5 1.4 4.7 3.7 6.2L5 21l4.2-2.2c.9.2 1.8.3 2.8.3 5.5 0 10-3.6 10-8.1S17.5 3 12 3z"/></svg>公式LINEを友だち追加</a>
+          <small>相談だけでも、OK。</small>
+          <svg class="arrow" viewBox="0 0 120 70" fill="none" stroke="#FFE94A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M112 8C92 52 52 64 16 46"/><path d="M22.7 59.4L14 46L29.9 45.1"/></svg>
+        </div>
+      </div>
+      <figure class="stage">
+        <div class="burst" aria-hidden="true">
+          <svg viewBox="-2 -2 104 104"><polygon points="50,0 60.35,11.36 75,6.7 78.28,21.72 93.3,25 88.64,39.65 100,50 88.64,60.35 93.3,75 78.28,78.28 75,93.3 60.35,88.64 50,100 39.65,88.64 25,93.3 21.72,78.28 6.7,75 11.36,60.35 0,50 11.36,39.65 6.7,25 21.72,21.72 25,6.7 39.65,11.36" fill="#FF4F9A" stroke="#14141F" stroke-width="3" stroke-linejoin="round"/></svg>
+          <span>無料<b>プレゼント</b>あり</span>
+        </div>
+        <svg class="spark a" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2l4.5 13.5L38 20l-13.5 4.5L20 38l-4.5-13.5L2 20l13.5-4.5z" fill="#FFE94A" stroke="#14141F" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        <svg class="spark b" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2l4.5 13.5L38 20l-13.5 4.5L20 38l-4.5-13.5L2 20l13.5-4.5z" fill="#FFFFFF" stroke="#14141F" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        <div class="phone" role="img" aria-label="はじめての配信画面のイメージ。「はじめまして！」の文字と、「聞こえてるよ〜」などのコメントが並んでいる">
+          <div class="screen">
+            <span class="livepill">LIVE</span>
+            <div class="cd" aria-hidden="true">3</div>
+            <div class="greet" aria-hidden="true">
+              <span class="disp">はじめ<br>まして！</span>
+              <svg viewBox="0 0 160 14" fill="none" stroke="#FF4F9A" stroke-width="5" stroke-linecap="round"><path d="M4 8c14-8 24 8 38 0s24 8 38 0 24 8 38 0 24 8 38 0"/></svg>
+            </div>
+            <ul class="feed" aria-hidden="true">
+              <li>はじめまして！</li>
+              <li>聞こえてるよ〜</li>
+              <li>ドキドキしてる？</li>
+            </ul>
+            <div class="hearts" aria-hidden="true"></div>
+          </div>
+        </div>
+        <figcaption>配信画面のイメージです（タップでハート）</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<div class="strip" aria-hidden="true">
+  <div class="strip-in">
+    <div class="seq"><span>はじめまして！</span><i></i><span>聞こえてるかな？</span><i></i><span>ちょっと、やってみたい</span><i></i><span>何話そう？</span><i></i><span>ゆっくりで、いいよ</span><i></i><span>はじめまして！</span><i></i><span>聞こえてるかな？</span><i></i><span>ちょっと、やってみたい</span><i></i><span>何話そう？</span><i></i><span>ゆっくりで、いいよ</span><i></i></div>
+    <div class="seq"><span>はじめまして！</span><i></i><span>聞こえてるかな？</span><i></i><span>ちょっと、やってみたい</span><i></i><span>何話そう？</span><i></i><span>ゆっくりで、いいよ</span><i></i><span>はじめまして！</span><i></i><span>聞こえてるかな？</span><i></i><span>ちょっと、やってみたい</span><i></i><span>何話そう？</span><i></i><span>ゆっくりで、いいよ</span><i></i></div>
+  </div>
+</div>
+
+<section class="s worries">
+  <div class="wrap wgrid">
+    <div class="head">
+      <span class="kicker">ぜんぶ、わかる。</span>
+      <h2 class="h2">こんな「？」、ない？</h2>
+    </div>
+    <ul class="bubbles">
+      <li>何話せばいいか、分かんない</li>
+      <li>何から準備すればいいの？</li>
+      <li>誰も見に来なかったら、どうしよう</li>
+      <li>顔出し、やっぱり緊張する</li>
+      <li>何かやってみたいけど、最初の一歩が決まらない</li>
+    </ul>
+    <p class="after">その気持ちのままで、<wbr>だいじょうぶ。<br><em>ひとつずつ、準備していこう。</em></p>
+  </div>
+</section>
+
+<section class="s can">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">SCENE 1 ライバーズ</span>
+      <h2 class="h2"><span class="nb">ライバーズで</span><span class="nb">できること</span></h2>
+    </div>
+    <ul class="cards">
+      <li class="card st">
+        <span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14141F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg></span>
+        <h3>まず、相談</h3>
+        <p>フォロワーがいない状態からでも、ライブを始められる場合があります。個人で始めるときは、フォロワー数などの条件がある場合もあります。</p>
+      </li>
+      <li class="card st">
+        <span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14141F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18l6-6 4 4 6-8"/><path d="M15 8h5v5"/></svg></span>
+        <h3>続けるサポート</h3>
+        <p>伸ばし方のサポートを受けられます。「どう話そう」「どう見せよう」といった、続けるなかでの迷いも相談できます。</p>
+      </li>
+      <li class="card st">
+        <span class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#14141F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.3L20 9l-4.3 3.8L17 18.5 12 15.6 7 18.5l1.3-5.7L4 9l5.8-.7z"/></svg></span>
+        <h3>収益につながる場合も</h3>
+        <p>投げ銭などの形で、収益につながる場合もあります。出方には個人差があり、約束できるものではありません。</p>
+      </li>
+    </ul>
+    <p class="note-line">具体的な内容は、お話しするときに説明します。</p>
+    <p class="about"><b>僕らについて</b><br>カメラマンと配信の2人で、AI・撮影・配信の面から「ちょっとやってみたい」を最初の配信につなげるお手伝いをしています。</p>
+  </div>
+</section>
+
+<section class="s gift">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">無料プレゼント5つ</span>
+      <h2 class="h2">初ライブ準備セット</h2>
+    </div>
+    <div class="gacha st">
+      <svg class="machine" viewBox="0 0 160 190" aria-hidden="true">
+        <circle cx="80" cy="70" r="60" fill="#DCE5FF" stroke="#14141F" stroke-width="4"/>
+        <circle cx="52" cy="84" r="15" fill="#FF4F9A" stroke="#14141F" stroke-width="3"/>
+        <circle cx="86" cy="92" r="15" fill="#FFE94A" stroke="#14141F" stroke-width="3"/>
+        <circle cx="112" cy="70" r="15" fill="#FFFFFF" stroke="#14141F" stroke-width="3"/>
+        <circle cx="70" cy="56" r="15" fill="#2B54FF" stroke="#14141F" stroke-width="3"/>
+        <circle cx="100" cy="42" r="14" fill="#FF4F9A" stroke="#14141F" stroke-width="3"/>
+        <path d="M44 46c8-14 22-22 36-22" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+        <rect x="26" y="124" width="108" height="58" rx="14" fill="#FF4F9A" stroke="#14141F" stroke-width="4"/>
+        <rect x="60" y="146" width="40" height="28" rx="8" fill="#14141F"/>
+        <circle cx="80" cy="135" r="9" fill="#FFE94A" stroke="#14141F" stroke-width="3"/>
+      </svg>
+      <div class="g-out">
+        <span class="g-tag" id="gtag">たとえば、こんなネタ</span>
+        <p class="g-text" id="gtext" aria-live="polite">聞こえてるかな？声、ちゃんと届いてるといいな。</p>
+      </div>
+      <button type="button" class="btn pink" id="gbtn">ネタガチャをまわす</button>
+    </div>
+    <ul class="tickets">
+      <li><b>準備チェックリスト</b><span>スマホ・光・音・話すことを、ひとつずつ確認できます。</span></li>
+      <li><b>ネタガチャ</b><span>何を話すか迷ったら、ガチャを回してネタを引けます。</span></li>
+      <li><b>見せ方ガイド</b><span>顔と声と動きを土台に、見せ方の工夫を紹介します。</span></li>
+      <li><b>AIプロンプト集</b><span>配信で何を話すか、AIに相談するための文章です。</span></li>
+      <li><b>初ライブ30分台本</b><span>名前やテーマを入れると、30分の流れができます。</span></li>
+    </ul>
+    <p class="gift-note">5つとも、公式LINEのメニューから見られます。</p>
+  </div>
+</section>
+
+<section class="s flow">
+  <div class="wrap split">
+    <div class="head">
+      <span class="kicker">18歳以上で、顔を出して配信できる方へ</span>
+      <h2 class="h2">所属したい人の<br>応募の流れ</h2>
+      <p>SCENE 1 ライバーズは、NEO STREAMへの所属に関する相談・応募窓口です。</p>
+      <p>相談や面談をしなくても、申請できます。</p>
+    </div>
+    <div>
+      <ol class="steps">
+        <li><b>公式LINEを友だち追加して、4つの質問に答える</b></li>
+        <li><b>メニューの「応募する」を押す</b></li>
+        <li><b>必須の動画を、最後まで見る<span class="tag">約23分</span></b></li>
+        <li><b>申請フォームを送信する</b><span>送信が終わったら、完了画面の「報告文をコピー」を押して、LINEのトークに貼り付けて、一度だけ送ってください。</span></li>
+      </ol>
+      <p class="memo">フォームを送っただけでは、所属は完了していません。このあとの流れは、担当者がご案内します。<br>先に話を聞きたい方は、メニューの「担当者に相談」からどうぞ。</p>
+    </div>
+  </div>
+</section>
+
+<section class="s">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">気になること、ぜんぶ。</span>
+      <h2 class="h2">よくある質問</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>顔を出さないと、だめですか？</summary>
+        <p>SCENE 1 ライバーズ経由の募集では、所属後に顔出し配信ができる方を対象としています。テスト配信での顔出しは必須ではありません。</p>
+      </details>
+      <details>
+        <summary>フォロワーがいなくても始められますか？</summary>
+        <p>フォロワーがいない状態からでも、ライブを始められる場合があります。個人で始めるときは、フォロワー数などの条件がある場合もあります。どんな形で始められるかは、相談のときにお話しします。</p>
+      </details>
+      <details>
+        <summary>機材は、何が必要ですか？</summary>
+        <p>まずは、いま持っているスマホで試してみてください。買い足す前に、準備チェックリストの「光と背景」「画角と音」を見て、置き方や場所を整えてみましょう。</p>
+      </details>
+      <details>
+        <summary>収益は、どれくらいになりますか？</summary>
+        <p>投げ銭などの形で、収益につながる場合もあります。ただ、出方には個人差があります。約束できることではないので、金額の目安は載せていません。</p>
+      </details>
+      <details>
+        <summary>相談したら、入らないといけませんか？</summary>
+        <p>相談だけでも大丈夫です。話を聞いてから、入るかどうかをゆっくり決めてください。</p>
+      </details>
+      <details>
+        <summary>何歳から入れますか？</summary>
+        <p>事務所への所属は、18歳以上の方が対象です。17歳以下の方は、まず「初ライブ準備セット」を楽しんでください。</p>
+      </details>
+    </div>
+    <p class="more"><a href="https://trhk10346-cloud.github.io/livers-gift/faq.html">ほかの質問も見る</a></p>
+  </div>
+</section>
+
+<section class="s end">
+  <div class="wrap">
+    <p class="hand">小さなことでも、OK。</p>
+    <h2 class="disp"><span class="nb">気になったら、</span><span class="nb">まずLINEで。</span></h2>
+    <div class="cta" data-cta style="align-items:center">
+      <a class="btn big" href="https://lin.ee/980fgAi"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#14141F" d="M12 3C6.5 3 2 6.6 2 11c0 2.5 1.4 4.7 3.7 6.2L5 21l4.2-2.2c.9.2 1.8.3 2.8.3 5.5 0 10-3.6 10-8.1S17.5 3 12 3z"/></svg>公式LINEを友だち追加</a>
+    </div>
+    <p class="caution">話を聞くだけでもかまいません。LINEでは、住所・電話番号・パスワードなどは送らないでください。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>SCENE 1 ライバーズ</b>
+    <span>このページは、18歳以上の方に向けた内容です。</span>
+    <span>収益の出方には個人差があり、収入を保証するものではありません。</span>
+    <span>このページは、TikTokの公式ページではありません。</span>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="btn" href="https://lin.ee/980fgAi">公式LINEを友だち追加</a>
+</div>
+
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* sticky bar: hidden while a main button is on screen */
+  var bar = document.querySelector('.sticky');
+  var targets = document.querySelectorAll('[data-cta]');
+  if (bar && 'IntersectionObserver' in window) {
+    var seen = new Set();
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+      var hide = seen.size > 0;
+      bar.classList.toggle('hide', hide);
+      bar.inert = hide;
+    });
+    targets.forEach(function (t) { io.observe(t); });
+  }
+
+  /* the live room in the hero */
+  var screen = document.querySelector('.screen');
+  var feed = document.querySelector('.feed');
+  var hearts = document.querySelector('.hearts');
+  var cd = document.querySelector('.cd');
+  var pool = ['声、聞きやすいよ', '何話すの？', '初ライブだ！', 'ゆっくりでいいよ', '見てるよ〜', 'また来るね', 'はじめまして！', '聞こえてるよ〜', 'がんばれ〜！', 'ドキドキしてる？'];
+  var colors = ['#FF4F9A', '#FFFFFF', '#2B54FF'];
+  function addComment(text) {
+    var li = document.createElement('li');
+    li.textContent = text;
+    li.className = 'pop';
+    feed.appendChild(li);
+    while (feed.children.length > 4) feed.removeChild(feed.firstElementChild);
+  }
+  function heart() {
+    var h = document.createElement('span');
+    h.className = 'heart';
+    h.style.setProperty('--x', (Math.random() * 36 - 18).toFixed(0) + 'px');
+    h.style.setProperty('--d', (2.4 + Math.random() * 1.2).toFixed(1) + 's');
+    h.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8 3 4.5 6.4 4.5c2 0 3.5 1.1 4.3 2.6.3.5.5.5.6.5.1 0 .3 0 .6-.5.8-1.5 2.3-2.6 4.3-2.6 3.4 0 5.5 3.5 4 7.2C19.5 16.4 12 21 12 21z" fill="' + colors[Math.floor(Math.random() * colors.length)] + '" stroke="#14141F" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+    hearts.appendChild(h);
+    setTimeout(function () { if (h.parentNode) h.parentNode.removeChild(h); }, 3800);
+  }
+  function startLive() {
+    var i = 0;
+    setInterval(function () { addComment(pool[i++ % pool.length]); }, 1500);
+    setInterval(heart, 700);
+  }
+  if (screen && feed && hearts && cd && !reduce) {
+    var n = 3;
+    screen.classList.add('counting');
+    cd.textContent = n;
+    var t = setInterval(function () {
+      n--;
+      if (n > 0) { cd.textContent = n; return; }
+      clearInterval(t);
+      screen.classList.remove('counting');
+      startLive();
+    }, 800);
+  }
+  if (screen && hearts) {
+    screen.addEventListener('click', function () { if (reduce) return; for (var k = 0; k < 5; k++) setTimeout(heart, k * 90); });
+  }
+
+  /* neta gacha: real lines from the free set */
+  var items = [
+    ['始まりのひと言', '聞こえてるかな？声、ちゃんと届いてるといいな。'],
+    ['始まりのひと言', 'はじめまして！今日は10分くらい、ゆるっとおしゃべりします。'],
+    ['始まりのひと言', '手を振ってみます！ひらひら〜。来てくれてありがとう！'],
+    ['始まりのひと言', 'ふらっと来てくれた人も、ありがとう。気軽に見ていってね。'],
+    ['今日のテーマ', '今日のテーマは「最近ハマっていること」。話し出すと止まらないかも！'],
+    ['今日のテーマ', '今日のテーマは「好きな食べ物ベスト3」。みんなのも教えてね。'],
+    ['今日のテーマ', '今日のテーマは「休みの日の過ごし方」。みんなはどう過ごしてる？'],
+    ['今日のテーマ', '今日のテーマは「どっち派？」。コーヒー派かお茶派か、みんなも教えてね。'],
+    ['沈黙対策', 'みんなは朝型？夜型？ちなみに、私は夜型です。'],
+    ['沈黙対策', 'いま見てくれてる人、どんな気分？ひとことで教えてね。'],
+    ['沈黙対策', 'ここでクイズです！今日の私の晩ごはんは何でしょう？ヒントは……あったかいです。'],
+    ['沈黙対策', 'ちょっと立ち上がって、伸びをしてみます。ん〜っ。はい、戻りました。']
+  ];
+  var btn = document.getElementById('gbtn');
+  var out = document.getElementById('gtext');
+  var tag = document.getElementById('gtag');
+  var mach = document.querySelector('.machine');
+  var last = 0;
+  if (btn && out && tag && mach) {
+    btn.addEventListener('click', function () {
+      var i;
+      do { i = Math.floor(Math.random() * items.length); } while (i === last);
+      last = i;
+      mach.classList.remove('shake'); void mach.offsetWidth; mach.classList.add('shake');
+      setTimeout(function () {
+        tag.textContent = items[i][0];
+        out.textContent = items[i][1];
+        out.classList.remove('pop'); void out.offsetWidth; out.classList.add('pop');
+      }, reduce ? 0 : 480);
+    });
+  }
+})();
+</script>
+</body>
+</html>
